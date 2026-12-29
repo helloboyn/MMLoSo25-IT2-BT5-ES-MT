@@ -40,9 +40,7 @@ If you use this work, please cite:
 ```bibtex
 @inproceedings{singh-etal-2025-evaluating,
     title = "Evaluating {I}ndic{T}rans2 and {B}y{T}5 for {E}nglish{--}{S}antali Machine Translation Using the {O}l {C}hiki Script",
-    author = "Singh, Kshetrimayum Boynao  and
-      Ekbal, Asif  and
-      Pakray, Partha",
+    author = "Singh, Kshetrimayum Boynao and Ekbal, Asif and Pakray, Partha",
     booktitle = "Proceedings of the 1st Workshop on Multimodal Models for Low-Resource Contexts and Social Impact (MMLoSo 2025)",
     month = dec,
     year = "2025",
