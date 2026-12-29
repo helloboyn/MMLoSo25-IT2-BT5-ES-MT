@@ -15,12 +15,16 @@ This work accompanies the paper **"Evaluating IndicTrans2 and ByT5 for English�
 
 We compare a fine-tuned IndicTrans2 model with the byte-level ByT5 model for English ↔ Santali translation in the Ol Chiki script. Both are trained on the MMLoSo Shared Task data and public English–Santali resources, and are evaluated on IN22-Gen and Flores200-dev.
 
-| Test set | Direction | IndicTrans2 (BLEU / chrF++) | ByT5 (BLEU / chrF++) |
-|---|---|---|---|
-| IN22-Gen | Santali → English | 26.8 / 53.9 | 5.6 / 30.2 |
-| IN22-Gen | English → Santali | 7.3 / 40.3 | 2.9 / 32.6 |
-| Flores200-dev | Santali → English | 22.0 / 49.2 | 6.1 / 26.7 |
-| Flores200-dev | English → Santali | 4.7 / 32.7 | 2.7 / 23.7 |
+| Test set | Model | BLEU (En→Sa) | chrF++ (En→Sa) | BLEU (Sa→En) | chrF++ (Sa→En) |
+|---|---|---|---|---|---|
+| IN22-Gen | IndicTrans2-baseline | 5.5 | 35.8 | 24.8 | 51.0 |
+| IN22-Gen | IndicTrans2-finetuned | **7.3** | **40.3** | **26.8** | **53.9** |
+| IN22-Gen | ByT5 Model | 2.9 | 32.6 | 5.6 | 30.2 |
+| Flores200-dev | IndicTrans2-baseline | 3.3 | 29.5 | 19.5 | 45.1 |
+| Flores200-dev | IndicTrans2-finetuned | **4.7** | **32.7** | **22.0** | **49.2** |
+| Flores200-dev | ByT5-finetune | 2.7 | 23.7 | 6.1 | 26.7 |
+
+*Table 4 of the paper: BLEU and chrF++ scores for IndicTrans2 (baseline and finetuned) and ByT5 on the IN22-Gen and Flores200-dev test sets.*
 
 ## What's on Hugging Face
 
