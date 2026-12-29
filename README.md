@@ -19,8 +19,8 @@ We compare a fine-tuned IndicTrans2 model with the byte-level ByT5 model for Eng
 |---|---|---|---|
 | IN22-Gen | Santali → English | 26.8 / 53.9 | 5.6 / 30.2 |
 | IN22-Gen | English → Santali | 7.3 / 40.3 | 2.9 / 32.6 |
-| Flores200-dev | Santali → English | 22.0 / 49.2 | – |
-| Flores200-dev | English → Santali | 4.7 / 32.7 | – |
+| Flores200-dev | Santali → English | 22.0 / 49.2 | 6.1 / 26.7 |
+| Flores200-dev | English → Santali | 4.7 / 32.7 | 2.7 / 23.7 |
 
 ## What's on Hugging Face
 
