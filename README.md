@@ -1,7 +1,7 @@
 # English–Santali MT with IndicTrans2 and ByT5 (Ol Chiki)
 
 > **This repository has moved to Hugging Face.**
-> The code (preprocessing, training, prediction and translation scripts), the data and the outputs now live at:
+> The code (preprocessing, training, prediction and translation scripts), the data and the trained ByT5 models now live at:
 >
 > ### 👉 [huggingface.co/datasets/helloboyn/MMLoSo25-IT2-BT5-ES-MT](https://huggingface.co/datasets/helloboyn/MMLoSo25-IT2-BT5-ES-MT)
 >
@@ -24,8 +24,9 @@ We compare a fine-tuned IndicTrans2 model with the byte-level ByT5 model for Eng
 
 ## What's on Hugging Face
 
+- Data: training set, IN22-Conv validation set, IN22-Gen and Flores200-dev test sets
 - Preprocessing, training, prediction and translation scripts for ByT5
-- Data and model outputs
+- The trained ByT5 models (English → Santali and Santali → English)
 
 Access to the Hugging Face files requires accepting the repository's access conditions while signed in.
 
