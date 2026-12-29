@@ -5,7 +5,7 @@
 >
 > ### 👉 [huggingface.co/datasets/helloboyn/MMLoSo25-IT2-BT5-ES-MT](https://huggingface.co/datasets/helloboyn/MMLoSo25-IT2-BT5-ES-MT)
 >
-> This GitHub repository is no longer updated. Please use the Hugging Face repository for everything.
+> This GitHub repository is no longer updated. **For the data, the code and reproducing the results, please follow the Hugging Face repository.**
 
 ## About
 
