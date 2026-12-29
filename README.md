@@ -43,10 +43,6 @@ If you use this work, please cite:
     author = "Singh, Kshetrimayum Boynao  and
       Ekbal, Asif  and
       Pakray, Partha",
-    editor = "Shukla, Ankita  and
-      Kumar, Sandeep  and
-      Bedi, Amrit Singh  and
-      Chakraborty, Tanmoy",
     booktitle = "Proceedings of the 1st Workshop on Multimodal Models for Low-Resource Contexts and Social Impact (MMLoSo 2025)",
     month = dec,
     year = "2025",
