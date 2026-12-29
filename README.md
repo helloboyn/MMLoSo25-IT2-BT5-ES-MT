@@ -15,6 +15,8 @@ This work accompanies the paper **"Evaluating IndicTrans2 and ByT5 for English�
 
 We compare a fine-tuned IndicTrans2 model with the byte-level ByT5 model for English ↔ Santali translation in the Ol Chiki script. Both are trained on the MMLoSo Shared Task data and public English–Santali resources, and are evaluated on IN22-Gen and Flores200-dev.
 
+IndicTrans2 results use the distilled 200M models: `ai4bharat/indictrans2-en-indic-dist-200M` (English → Santali) and `ai4bharat/indictrans2-indic-en-dist-200M` (Santali → English).
+
 | Test set | Model | BLEU (En→Sa) | chrF++ (En→Sa) | BLEU (Sa→En) | chrF++ (Sa→En) |
 |---|---|---|---|---|---|
 | IN22-Gen | IndicTrans2-baseline | 5.5 | 35.8 | 24.8 | 51.0 |
